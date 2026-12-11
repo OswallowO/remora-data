@@ -700,3 +700,4 @@
 {"utc": "2026-12-10 14:53:45", "taipei": "2026-12-10 22:53:45", "finmind_latest": "2026-12-10", "target": "2026-12-10", "status": "skip-already-ready"}
 {"utc": "2026-12-11 07:12:25", "taipei": "2026-12-11 15:12:25", "finmind_latest": "2026-12-10", "target": "2026-12-10", "status": "skip-already-ready"}
 {"utc": "2026-12-11 07:30:36", "taipei": "2026-12-11 15:30:36", "finmind_latest": "2026-12-10", "target": "2026-12-10", "status": "skip-already-ready"}
+{"utc": "2026-12-11 07:58:31", "taipei": "2026-12-11 15:58:31", "finmind_latest": "2026-12-11", "target": "2026-12-11", "status": "produced"}
