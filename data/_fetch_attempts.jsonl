@@ -724,3 +724,5 @@
 {"utc": "2026-12-16 22:17:50", "taipei": "2026-12-17 06:17:50", "finmind_latest": null, "target": "2026-12-16", "status": "wait-not-published"}
 {"utc": "2026-12-16 22:34:34", "taipei": "2026-12-17 06:34:34", "finmind_latest": null, "target": "2026-12-16", "status": "wait-not-published"}
 {"utc": "2026-12-16 22:53:11", "taipei": "2026-12-17 06:53:11", "finmind_latest": null, "target": "2026-12-16", "status": "wait-not-published"}
+{"utc": "2026-12-17 06:15:36", "taipei": "2026-12-17 14:15:36", "finmind_latest": null, "target": "2026-12-17", "status": "quote-late(endpoint=2026-12-16, run=2026-12-17) → lup 已寫進 2026-12-16;分點照跑"}
+{"utc": "2026-12-17 06:17:17", "taipei": "2026-12-17 14:17:17", "finmind_latest": null, "target": "2026-12-17", "status": "wait-not-published"}

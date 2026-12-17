@@ -1,10 +1,10 @@
 {
  "date": "2026-12-16",
  "quote_date": "2026-12-16",
+ "run_date": "2026-12-17",
  "source": "endpoint Date field(直接判定,非推論)",
  "twse_date": "2026-12-16",
  "tpex_date": "2026-12-16",
- "lup_source": "twse/tpex",
- "lup_n": 2384,
- "checked_at": "2026-12-16T22:51:08"
+ "note": "行情晚到:寫進它真正屬於的日期;stocklist 未產出",
+ "checked_at": "2026-12-17T06:15:36"
 }
