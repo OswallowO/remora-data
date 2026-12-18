@@ -4,7 +4,7 @@
  "run_date": "2026-12-18",
  "source": "endpoint Date field(直接判定,非推論)",
  "twse_date": "2026-12-17",
- "tpex_date": "2026-12-17",
+ "tpex_date": null,
  "note": "行情晚到:寫進它真正屬於的日期;stocklist 未產出",
- "checked_at": "2026-12-18T05:42:47"
+ "checked_at": "2026-12-18T06:01:38"
 }
