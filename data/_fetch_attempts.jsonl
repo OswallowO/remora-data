@@ -787,3 +787,4 @@
 {"utc": "2026-12-29 00:12:26", "taipei": "2026-12-29 08:12:26", "finmind_latest": null, "target": "2026-12-29", "status": "wait-not-published"}
 {"utc": "2026-12-29 00:26:24", "taipei": "2026-12-29 08:26:24", "finmind_latest": null, "target": "2026-12-29", "status": "quote-late(endpoint=2026-12-28, run=2026-12-29) → lup 已寫進 2026-12-28;分點照跑"}
 {"utc": "2026-12-29 00:28:08", "taipei": "2026-12-29 08:28:08", "finmind_latest": null, "target": "2026-12-29", "status": "wait-not-published"}
+{"utc": "2026-12-29 07:33:15", "taipei": "2026-12-29 15:33:15", "finmind_latest": null, "target": "2026-12-29", "status": "wait-not-published"}
