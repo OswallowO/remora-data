@@ -1,10 +1,10 @@
 {
  "date": "2026-12-30",
- "quote_date": "2026-12-29",
+ "quote_date": "2026-12-30",
  "source": "endpoint Date field(直接判定,非推論)",
- "twse_date": "2026-12-29",
- "tpex_date": "2026-12-29",
- "lup_source": "finmind(TaiwanStockPrice close-spread)",
- "lup_n": 226,
- "checked_at": "2026-12-30T07:29:35"
+ "twse_date": "2026-12-30",
+ "tpex_date": "2026-12-30",
+ "lup_source": "twse/tpex",
+ "lup_n": 2355,
+ "checked_at": "2026-12-30T23:54:17"
 }
