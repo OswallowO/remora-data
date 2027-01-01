@@ -809,3 +809,5 @@
 {"utc": "2027-01-01 07:47:13", "taipei": "2027-01-01 15:47:13", "finmind_latest": null, "target": "2027-01-01", "status": "wait-not-published"}
 {"utc": "2027-01-01 21:27:06", "taipei": "2027-01-02 05:27:06", "finmind_latest": null, "target": "2027-01-01", "status": "quote-late(endpoint=2026-12-31, run=2027-01-01) → lup 已寫進 2026-12-31;分點照跑"}
 {"utc": "2027-01-01 21:28:59", "taipei": "2027-01-02 05:28:59", "finmind_latest": null, "target": "2027-01-01", "status": "wait-not-published"}
+{"utc": "2027-01-01 21:40:43", "taipei": "2027-01-02 05:40:43", "finmind_latest": null, "target": "2027-01-01", "status": "quote-late(endpoint=2026-12-31, run=2027-01-01) → lup 已寫進 2026-12-31;分點照跑"}
+{"utc": "2027-01-01 21:42:35", "taipei": "2027-01-02 05:42:35", "finmind_latest": null, "target": "2027-01-01", "status": "wait-not-published"}
